@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University of Technology Sarawak Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <section class="hero-panel">
+        <p class="eyebrow">University of Technology Sarawak</p>
+        <h1>UTS Digital Assistant</h1>
+        <p class="hero-copy">
+          A professional enquiry assistant for prospective and current students,
+          offering guided support on admissions, programmes, fees, campus
+          services, and essential university information.
+        </p>
+
+        <div class="hero-highlights" aria-label="UTS highlights">
+          <article class="highlight-card">
+            <p class="highlight-label">Focused Support</p>
+            <p>Admissions, tuition, accommodation, and student services in one place.</p>
+          </article>
+          <article class="highlight-card">
+            <p class="highlight-label">Campus Base</p>
+            <p>Sibu, Sarawak with official UTS contact and campus information built in.</p>
+          </article>
+        </div>
+
+        <div class="contact-card" id="contactCard">
+          <p class="contact-label">Main Enquiry</p>
+          <p id="contactEmail">Loading contact info...</p>
+          <p id="contactPhone"></p>
+        </div>
+      </section>
+
+      <section class="chat-panel">
+        <div class="chat-header">
+          <div>
+            <p class="chat-label">Live Assistant</p>
+            <h2 id="chatTitle">Loading...</h2>
+          </div>
+          <span class="status-pill" id="statusPill">Checking status</span>
+        </div>
+
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+
+        <form class="chat-form" id="chatForm">
+          <label class="sr-only" for="messageInput">Ask the chatbot</label>
+          <textarea
+            id="messageInput"
+            name="message"
+            rows="3"
+            placeholder="Ask about deadlines, tuition, housing, office hours..."
+            required
+          ></textarea>
+          <button type="submit" id="sendButton">Send</button>
+        </form>
+      </section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

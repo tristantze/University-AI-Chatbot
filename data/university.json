@@ -1,0 +1,121 @@
+{
+  "universityName": "University of Technology Sarawak",
+  "shortName": "UTS",
+  "website": "https://www.uts.edu.my/",
+  "welcomeMessage": "Hi! I'm the University of Technology Sarawak assistant. I can help with UTS admissions, fees, programmes, accommodation, campus facilities, and student services.",
+  "contacts": {
+    "admissionsEmail": "enquiry@uts.edu.my",
+    "supportEmail": "enquiry@uts.edu.my",
+    "phone": "(+6) 084-367300",
+    "fax": "(+6) 084-367301",
+    "mainCampusAddress": "No. 1, Jalan Universiti, 96000 Sibu, Sarawak, Malaysia",
+    "kuchingMarketingOfficePhone": "(+6) 082-422622"
+  },
+  "knowledgeBase": [
+    {
+      "topic": "about_uts",
+      "keywords": ["about", "uts", "university", "technology sarawak", "overview", "what is uts"],
+      "answer": "University of Technology Sarawak (UTS) is a private university in Sibu, Sarawak. According to its official site, it was established to support Sarawak's vision for high-level technical education and talent development, especially for science, technology, and applied industry needs."
+    },
+    {
+      "topic": "location_and_contact",
+      "keywords": ["address", "location", "where", "campus", "contact", "phone", "email", "sibu"],
+      "answer": "UTS main campus is at No. 1, Jalan Universiti, 96000 Sibu, Sarawak, Malaysia. The main contact number is (+6) 084-367300 and the main enquiry email is enquiry@uts.edu.my."
+    },
+    {
+      "topic": "office_hours",
+      "keywords": ["hours", "office hours", "open", "business hours", "visit", "campus tour"],
+      "answer": "For admission enquiries and campus visits, the published business hours are Monday to Friday, 8:00 a.m. to 5:00 p.m."
+    },
+    {
+      "topic": "ownership_and_status",
+      "keywords": ["public", "private", "owner", "owned", "government", "status"],
+      "answer": "UTS states that it is a private university registered under Malaysia's IPTS Act 555, and that it is fully owned by the Sarawak State Government through the State Financial Secretary Incorporated."
+    },
+    {
+      "topic": "accreditation",
+      "keywords": ["recognised", "recognized", "accredited", "mqa", "approval", "ministry"],
+      "answer": "UTS says its programmes are accredited by the Malaysian Qualifications Agency (MQA) and approved by the Ministry of Higher Education Malaysia."
+    },
+    {
+      "topic": "schools_and_faculties",
+      "keywords": ["schools", "faculties", "departments", "academic schools", "faculties available"],
+      "answer": "UTS lists these main academic schools and centres: School of Foundation Studies, School of Engineering and Technology, School of Business and Management, School of Built Environment, School of Computing and Creative Media, School of Postgraduate Studies, and the Centre of University Courses and Innovative Learning."
+    },
+    {
+      "topic": "foundation_programmes",
+      "keywords": ["foundation", "pre-u", "pre university", "foundation in science", "foundation in arts"],
+      "answer": "UTS offers Foundation in Science and Foundation in Arts. For local students, the official tuition page lists RM10,000 per year for each foundation programme, while the international-student tuition page lists RM13,000 per year."
+    },
+    {
+      "topic": "undergraduate_programmes_general",
+      "keywords": ["undergraduate", "degree", "bachelor", "programmes", "courses available", "what can i study"],
+      "answer": "UTS offers undergraduate programmes across engineering, business, built environment, and computing/creative media. Examples include Civil Engineering, Mechanical Engineering, Electrical Engineering, Food Technology, Occupational Safety and Health, Business Administration, Accountancy, Marketing, Technology Management, Quantity Surveying, Architecture, Interior Design, Property and Construction Management, Computer Science, Industrial Design, Creative Digital Media, and Mobile Game Development."
+    },
+    {
+      "topic": "computing_and_creative_media",
+      "keywords": ["computer science", "computing", "creative media", "game development", "industrial design", "digital media", "it course"],
+      "answer": "Under the School of Computing and Creative Media, UTS lists Bachelor of Computer Science (Hons), Bachelor of Arts in Industrial Design (Hons), Bachelor of Arts (Hons) in Creative Digital Media, and Bachelor of Mobile Game Development (Hons)."
+    },
+    {
+      "topic": "postgraduate_programmes",
+      "keywords": ["postgraduate", "master", "phd", "mba", "research", "graduate school"],
+      "answer": "UTS offers postgraduate study including Master of Architecture, Master of Business Administration, Master of Construction Management, Master of Project Management, Master of Science in Business Management, Master of Engineering, Master of Science in Applied Sciences, Master in Computing, and PhD programmes in business management, architecture, construction management, engineering, applied sciences, and computing."
+    },
+    {
+      "topic": "entry_requirements_foundation",
+      "keywords": ["entry requirement", "qualification", "spm", "uec", "foundation requirements", "minimum grades"],
+      "answer": "For foundation entry, UTS publishes that Foundation in Science generally requires a pass in SPM or equivalent with five Grade Cs including Mathematics and one science subject, or UEC with three Grade Bs including Mathematics and one science subject. Foundation in Arts generally requires a pass in SPM or equivalent with five Grade Cs, or UEC with four Grade Bs."
+    },
+    {
+      "topic": "entry_requirements_undergraduate",
+      "keywords": ["bachelor requirements", "degree requirements", "stpm", "a-level", "diploma", "matriculation", "foundation entry"],
+      "answer": "UTS says undergraduate entry requirements vary by programme. In general, applicants may qualify through STPM/A-Level, UEC, Matriculation, Foundation, Diploma, or equivalent routes, with minimum subject and CGPA requirements depending on the degree."
+    },
+    {
+      "topic": "international_students",
+      "keywords": ["international", "english", "ielts", "muet", "visa", "international students"],
+      "answer": "UTS states that international applicants must meet programme-specific academic requirements and, for many postgraduate routes listed on the official entry page, English language requirements such as IELTS 5.0, MUET Band 3, or another equivalent qualification approved by the university senate."
+    },
+    {
+      "topic": "tuition_fees_general",
+      "keywords": ["tuition", "fees", "cost", "price", "how much", "fee structure"],
+      "answer": "UTS publishes detailed tuition schedules by programme and student category. Fees differ for foundation, undergraduate, postgraduate, local, Sarawakian bursary categories, and international students, so the best answer depends on the exact programme and whether the student is local, Sarawakian, B40, or international."
+    },
+    {
+      "topic": "tuition_computer_science",
+      "keywords": ["computer science fee", "bcs fee", "bachelor of computer science fee", "computing fee", "computer science", "bachelor of computer science", "how much is computer science", "computer science cost"],
+      "answer": "For Bachelor of Computer Science (Hons), the official UTS tuition page lists estimated local total fees of RM52,440, about RM14,983 per year, with a 50% Sarawakian bursary estimate of RM26,220 and an 80% Sarawakian B40 estimate of RM10,488 total. The international-student tuition page lists RM19,743 per year."
+    },
+    {
+      "topic": "tuition_business",
+      "keywords": ["business fee", "mba fee", "business administration fee", "accountancy fee", "marketing fee", "mba cost", "business administration cost", "how much is mba"],
+      "answer": "For local undergraduates, UTS lists estimated total fees of RM48,650 for Bachelor of Business Administration (Hons), RM46,430 for Bachelor of Accountancy (Hons), RM48,940 for Bachelor of Business (Hons) in Marketing, and RM48,790 for Bachelor of Technology Management (Hons). UTS also publishes MBA coursework fees, with local full-time tuition listed at RM21,850 before any UTS scholarship adjustments."
+    },
+    {
+      "topic": "financial_assistance",
+      "keywords": ["scholarship", "financial aid", "loan", "ptptn", "mara", "yayasan", "bursary"],
+      "answer": "UTS highlights financial assistance support including PTPTN, Yayasan Sarawak, MARA, Sarawak Energy, and other agencies. The tuition page also shows Sarawakian bursary schemes and notes that UTS scholarships are available for some programmes and categories."
+    },
+    {
+      "topic": "accommodation",
+      "keywords": ["hostel", "housing", "accommodation", "dorm", "stay", "residence"],
+      "answer": "UTS campus-life pages state that student accommodation includes UTS Hostel, Unicity Hostel, and Unicity Shoplot. The Student Development and Services Centre also highlights hostel support as part of student services."
+    },
+    {
+      "topic": "student_services",
+      "keywords": ["student services", "sdsc", "counselling", "clubs", "student council", "support", "gym"],
+      "answer": "UTS highlights student support through the Student Development and Services Centre (SDSC), including student lounge access, a music room, ATM, gymnasium, counselling and career guidance, student clubs, financial aid support, and the student council."
+    },
+    {
+      "topic": "registry_and_academics",
+      "keywords": ["registry", "aard", "academic calendar", "registration", "exams", "timetable"],
+      "answer": "UTS says the Academic Affairs and Registry Department (AARD) handles student registration, the academic calendar, examinations, and timetabling."
+    },
+    {
+      "topic": "adult_learners_apel",
+      "keywords": ["apel", "adult learner", "prior learning", "experiential learning", "mature student"],
+      "answer": "UTS states that it accepts some non-formal enrolment into undergraduate programmes through APEL, which recognises prior experiential learning for eligible adult learners, subject to MQA and university requirements."
+    }
+  ]
+}

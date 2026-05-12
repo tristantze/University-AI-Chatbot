@@ -1,0 +1,17 @@
+{
+  "name": "university-chatbot",
+  "version": "1.0.0",
+  "description": "AI-powered university chatbot rebuilt from scratch.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "chatbot",
+    "university",
+    "ai",
+    "node"
+  ],
+  "license": "MIT"
+}
